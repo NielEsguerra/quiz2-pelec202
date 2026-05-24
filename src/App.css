@@ -1,38 +1,71 @@
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
   min-height: 100vh;
+  background: linear-gradient(180deg, #f4e0c2 0%, #e1c9a0 100%);
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  padding: 24px;
+  color: #4b2e0e;
+  font-family: Arial, sans-serif;
 }
 
-.App-link {
-  color: #61dafb;
+.app-card {
+  width: 100%;
+  max-width: 520px;
+  background: #f5e1cc;
+  border: 1px solid #c9a37b;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+h2 {
+  margin-top: 0;
+  color: #5c3f25;
+}
+
+.input-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.task-input {
+  flex: 1 1 240px;
+  min-width: 180px;
+  padding: 12px 14px;
+  border: 1px solid #b28965;
+  border-radius: 10px;
+  background: #fff6eb;
+  color: #4b2e0e;
+}
+
+.task-button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #8b5e3c;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.task-button:hover {
+  background-color: #7a5234;
+}
+
+.task-list {
+  margin-top: 22px;
+  padding-left: 18px;
+}
+
+.task-list li {
+  list-style-type: disc;
+  background: #fff2de;
+  border: 1px solid #d6b38c;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  color: #4d2f1a;
 }
